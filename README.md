@@ -27,13 +27,9 @@ Most important features: planet radius, equilibrium temperature, transit duratio
 A high score does not confirm a planet. Some features, such as star distance, may reflect which planets are easier to detect.
 
 ## Demo
-**Inputs**
+![TESS Exoplanet Detector with prediction](app1.png)
 
-![Inputs](app1.png)
-
-**Prediction**
-
-![Prediction](app2.png)
+![Remaining input fields](app2.png)
 
 ## Tools
 Python, pandas, scikit-learn, Matplotlib, Gradio, Google Colab
